@@ -94,11 +94,8 @@ This \(a\) is for **950nm wavelength**.
 
 ## TABULATION
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5e2e6e13-093f-4190-8ee1-86f4afb570e2" />
 
-<img width="500" height="543" alt="WhatsApp Image 2026-08-20 at 10 03 17 PM" src="https://github.com/user-attachments/assets/72dfea67-7231-4b7a-927a-33e432553604" />
-
-
----
 
 ## RESULT
 - Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.  
